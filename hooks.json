@@ -3,7 +3,7 @@
     "PreInvocation": [
       {
         "type": "command",
-        "command": "/Users/awa/.gemini/config/plugins/restart-wakeup-guard/scripts/guard",
+        "command": "./scripts/guard",
         "timeout": 5
       }
     ]
