@@ -1,6 +1,6 @@
 <div align="center">
 
-# Antigravity Wakeup Guard
+# <img src="https://antigravity.google/favicon.ico" width="30" height="30" style="vertical-align: text-bottom;"> Antigravity Wakeup Guard
 
 #### **简体中文** | [English](README_EN.md)
 
