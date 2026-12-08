@@ -1,0 +1,6 @@
+{
+  "name": "restart-wakeup-guard",
+  "displayName": "Restart Wakeup Guard",
+  "version": "1.0.0",
+  "description": "拦截 Antigravity 服务重启后由后台任务恢复机制触发的旧会话自动唤醒，避免静默消耗模型配额。"
+}
